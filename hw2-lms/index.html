@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Library System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Campus Library System</h1>
+        <nav>
+            <a href="#books">Featured Books</a>
+            <a href="#forms">Student &amp; Book Forms</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="books" class="card-section">
+            <h2>Featured Books</h2>
+            <div class="book-grid">
+                <div class="book-card">
+                    <img src="book1.jpg" alt="Database Systems book cover">
+                    <h3>Database Systems</h3>
+                    <ul>
+                        <li>Author: Ramez Elmasri</li>
+                        <li>Category: Computer Science</li>
+                        <li>Status: Available</li>
+                    </ul>
+                </div>
+
+                <div class="book-card">
+                    <img src="book2.jpg" alt="C Programming Basics book cover">
+                    <h3>C Programming Basics</h3>
+                    <ul>
+                        <li>Author: Brian Kernighan</li>
+                        <li>Category: Programming</li>
+                        <li>Status: Available</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <div class="list-box">
+                <h2>Library Rules</h2>
+                <ol>
+                    <li>Bring your student ID card.</li>
+                    <li>Return books within 14 days.</li>
+                    <li>Keep the reading area quiet.</li>
+                </ol>
+            </div>
+
+            <div class="list-box">
+                <h2>How to Borrow a Book</h2>
+                <ol>
+                    <li>Search for the book title.</li>
+                    <li>Fill out the borrow form below.</li>
+                    <li>Collect your book at the desk.</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="audio-section">
+            <h2>Study Room Audio</h2>
+            <div class="audio-box">
+                <p>Focus Music Track 1</p>
+                <audio controls>
+                    <source src="study.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </section>
+
+        <section id="forms" class="form-section">
+            <div class="form-box">
+                <h2>Student Registration Form</h2>
+                <form action="#" method="post">
+                    <label for="student-name">Full Name</label>
+                    <input type="text" id="student-name" name="student-name" placeholder="Enter your name" required>
+
+                    <label for="student-id">Student ID</label>
+                    <input type="text" id="student-id" name="student-id" placeholder="e.g. LIB-101" required>
+
+                    <label for="student-email">Email</label>
+                    <input type="email" id="student-email" name="student-email" placeholder="student@example.com" required>
+
+                    <button type="submit">Register Student</button>
+                </form>
+            </div>
+
+            <div class="form-box">
+                <h2>Book Issue Form</h2>
+                <form action="#" method="post">
+                    <label for="borrower-id">Student ID</label>
+                    <input type="text" id="borrower-id" name="borrower-id" placeholder="e.g. LIB-101" required>
+
+                    <label for="book-title">Book Title</label>
+                    <input type="text" id="book-title" name="book-title" placeholder="Enter book title" required>
+
+                    <label for="issue-date">Issue Date</label>
+                    <input type="date" id="issue-date" name="issue-date" required>
+
+                    <button type="submit">Request Book</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Campus Library System</p>
+    </footer>
+
+</body>
+</html>
